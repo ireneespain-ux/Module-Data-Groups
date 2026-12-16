@@ -1,1 +1,69 @@
 /** Write your CSS in here **/
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(238, 160, 160);
+}
+
+.quote-box {
+  width: 75%;
+  min-height: 350px;
+  padding: 60px;
+  box-sizing: border-box;
+  background-color: bisque;
+  color: rgb(224, 62, 113);
+  font-size: 700;
+  font-family: Georgia, serif;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+    background-color: rgb(224, 62, 113);
+    color: rgb(244, 241, 242);
+    font-size: large;
+    border-color: bisque;
+    font-family: Georgia, serif;
+    align-self: flex-end;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#quote {
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  line-height: 1.4;
+  color: rgb(224, 62, 113);
+  text-align: left;
+}
+
+#author {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    line-height: 1.4;
+    text-align: right;
+   
+}
+
+#author::before{
+    content: "-";
+}
+
+#author::after{
+    content:"-";
+}
+#quote::before {
+  content: "“";
+  font-size: 4rem;
+  margin-right: 10px;
+}
+
+#quote::after {
+  content: "”";
+  font-size: 4rem;
+  margin-left: 10px;
+}
